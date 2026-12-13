@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<p>{{ message }}</p>
+<ul>
+    {% for id, item in itens %}
+    <li><a href="{% url 'item_detalhe' id %}">{{ item.nome }}</a></li>
+    {% endfor %}
+</ul>
+{% endblock %}

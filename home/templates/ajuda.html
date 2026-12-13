@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<p>{{ message }}</p>
+<ul>
+    {% for topico in topicos %}
+    <li>{{ topico }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

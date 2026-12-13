@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block titulo %}{{ title }}{% endblock %}</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'index' %}">Início</a> |
+        <a href="{% url 'sobre' %}">Sobre</a> |
+        <a href="{% url 'contato' %}">Contato</a> |
+        <a href="{% url 'ajuda' %}">Ajuda</a> |
+        <a href="{% url 'dia_semana' %}">Dia da Semana</a> |
+        <a href="{% url 'perfil' %}">Perfil</a> |
+        <a href="{% url 'itens' %}">Item</a>
+    </nav>
+
+    <h1>{{ title }}</h1>
+
+    {% block conteudo %}
+    <p>{{ message }}</p>
+    {% endblock %}
+</body>
+</html>

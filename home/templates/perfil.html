@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<p>Nome de usuário: <strong>{{ nome }}</strong></p>
+<p>{{ message }}</p>
+
+<p>Ver outros perfis:
+    <a href="{% url 'perfil_nome' 'Maria' %}">Maria</a> |
+    <a href="{% url 'perfil_nome' 'Joao' %}">Joao</a> |
+    <a href="{% url 'perfil_nome' 'Ana' %}">Ana</a>
+</p>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<p>Código: {{ id }}</p>
+<p>Nome: {{ item.nome }}</p>
+<p>Preço: R$ {{ item.preco }}</p>
+<p><a href="{% url 'itens' %}">Voltar para a lista</a></p>
+{% endblock %}

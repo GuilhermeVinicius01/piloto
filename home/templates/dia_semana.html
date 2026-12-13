@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+<p>{{ message }}</p>
+
+<p>Escolha um número:</p>
+<p>
+    {% for n in numeros %}
+    <a href="{% url 'dia_semana_numero' n %}">{{ n }}</a>{% if not forloop.last %} |{% endif %}
+    {% endfor %}
+</p>
+{% endblock %}

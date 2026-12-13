@@ -1,22 +1,6 @@
+{% extends "base.html" %}
 
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-
-    <nav>
-        <a href="{% url 'index' %}">Início</a> |
-        <a href="{% url 'sobre' %}">Sobre</a> |
-        <a href="{% url 'contato' %}">Contato</a>
-    </nav>
-
-    <title>Página Inicial</title>
-</head>
-<body>
-    <h1>{{ title }}</h1>
-
-    <p>{{ message }}</p>
-
-    <p>Bem-vindo, {{ user_name }}!</p>
-</body>
-</html>
+{% block conteudo %}
+<p>{{ message }}</p>
+<p>Bem-vindo, {{ user_name }}!</p>
+{% endblock %}
